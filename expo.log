@@ -1,0 +1,11 @@
+
+> b12-barsenlona@1.0.0 web
+> expo start --web --port 8081 --clear
+
+Starting project at C:\Users\rcria\Documents\Codex\2026-05-08\opaa
+Starting Metro Bundler
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Web Bundled 8001ms C:\Users\rcria\Documents\Codex\2026-05-08\opaa\node_modules\expo\AppEntry.js (890 modules)
+Web Bundled 45ms C:\Users\rcria\Documents\Codex\2026-05-08\opaa\node_modules\expo\AppEntry.js (1 module)

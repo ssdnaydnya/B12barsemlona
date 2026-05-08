@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "B12 Barsenlona",
+    "slug": "b12-barsenlona",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#050806"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.b12barsenlona.app",
+      "config": {
+        "googleMapsApiKey": "COLOQUE_SUA_GOOGLE_MAPS_KEY"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#050806"
+      },
+      "package": "com.b12barsenlona.app",
+      "config": {
+        "googleMaps": {
+          "apiKey": "COLOQUE_SUA_GOOGLE_MAPS_KEY"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-apple-authentication",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "O B12 Barsenlona usa sua localização para mostrar jogos próximos."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#38ff7a"
+        }
+      ]
+    ]
+  }
+}
